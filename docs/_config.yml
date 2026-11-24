@@ -1,4 +1,37 @@
-title: Nuc-Astro 2026
-remote_theme: pages-themes/cayman@v0.2.0
+title: Nuclear Astrophysics
+course_code: NS3035
+description: Course website for Nuclear Astrophysics (NS3035), Department of Nuclear Science, University of Colombo, 2026.
+teacher: Dr. Dilruwan Dehiwalage Don
+department: Department of Nuclear Science, University of Colombo
+year: 2026
+
+# Photo behind the title on the home page (any image in docs/assets works)
+hero_image: assets/pdfs/veil.jpg
+
+# Links in the header and footer
+group_name: OriginsML Group
+group_url: https://originsml.github.io
+repo_url: https://github.com/Dilru1/nuc-astro-2026
+
+# Markdown and maths ($...$ and $$...$$ are rendered with MathJax)
+markdown: kramdown
+kramdown:
+  math_engine: mathjax
+  input: GFM
+  hard_wrap: false
+
+# Every page uses the course layout, even without front matter
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
 plugins:
-  - jekyll-remote-theme
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
+  - jekyll-relative-links
+
+relative_links:
+  enabled: true
+  collections: false

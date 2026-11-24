@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% assign is_home = false %}{% if page.url == "/" or page.url == "/index.html" %}{% assign is_home = true %}{% endif %}
+  <title>{% if is_home %}{{ site.course_code }} {{ site.title }}{% else %}{{ page.title | default: site.title }} | {{ site.course_code }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/theme/course.css' | relative_url }}">
+  <script>
+    window.MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body class="{% if is_home %}home{% else %}inner{% endif %}">
+
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="wordmark" href="{{ '/' | relative_url }}"><span class="code">{{ site.course_code }}</span> {{ site.title }}</a>
+    <nav aria-label="Course">
+      <a href="{{ '/' | relative_url }}#table-of-contents">Weeks</a>
+      <a href="{{ '/' | relative_url }}#bibliographic-project-2026">Bibliographic project</a>
+      <a href="{{ '/' | relative_url }}#assignments">Assignments</a>
+      <a href="{{ site.group_url }}">{{ site.group_name }}</a>
+    </nav>
+  </div>
+</header>
+
+{% if is_home %}
+<section class="hero" style="--hero: url('{{ site.hero_image | relative_url }}')">
+  <div class="wrap">
+    <p class="hero-code">{{ site.course_code }}, {{ site.year }}</p>
+    <h1>{{ site.title }}</h1>
+    <p class="hero-meta">{{ site.department }}<br>Taught by {{ site.teacher }}</p>
+  </div>
+</section>
+{% endif %}
+
+<main class="wrap">
+  {% unless is_home %}<p class="back"><a href="{{ '/' | relative_url }}">Course home</a></p>{% endunless %}
+  <article class="content">
+    {{ content }}
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p>{{ site.course_code }} {{ site.title }}, {{ site.department }}, {{ site.year }}.<br>
+       Taught by {{ site.teacher }}, <a href="{{ site.group_url }}">{{ site.group_name }}</a>.</p>
+    <p><a href="{{ site.repo_url }}">Course repository on GitHub</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

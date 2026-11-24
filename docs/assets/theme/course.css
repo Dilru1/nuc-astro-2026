@@ -1,0 +1,116 @@
+/* NS3035 course site, in the OriginsML style: white page, navy ink, plum links. */
+:root {
+  --paper: #ffffff;
+  --mist: #f3f5f7;
+  --ink: #18233a;
+  --slate: #57627a;
+  --rule: #dfe3ea;
+  --accent: #8a2c68;
+  --night: #05040b;
+  --serif: "Newsreader", Georgia, serif;
+  --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+.wrap { max-width: 60rem; margin: 0 auto; padding: 0 1.5rem; }
+a { color: var(--accent); text-underline-offset: 0.18em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+img { max-width: 100%; height: auto; }
+
+/* header */
+.site-header {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--rule);
+}
+.header-row { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding-top: 0.9rem; padding-bottom: 0.9rem; flex-wrap: wrap; }
+.wordmark { font-family: var(--serif); font-size: 1.25rem; font-weight: 600; color: var(--ink); text-decoration: none; }
+.wordmark .code { color: var(--accent); font-weight: 500; margin-right: 0.25rem; }
+nav { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+nav a { color: var(--slate); text-decoration: none; font-size: 0.95rem; }
+nav a:hover { color: var(--ink); }
+
+/* home hero: photo behind the title, text on a dark gradient */
+.hero {
+  min-height: min(48vh, 30rem);
+  display: flex; align-items: center;
+  padding: 4.5rem 0 3.5rem;
+  color: #f2eef8;
+  background:
+    linear-gradient(90deg, rgba(5,4,11,0.92) 0%, rgba(5,4,11,0.72) 45%, rgba(5,4,11,0.25) 100%),
+    var(--hero, none) center / cover no-repeat,
+    var(--night);
+}
+.hero .wrap { width: 100%; }
+.hero-code { font-size: 0.95rem; color: #c9c2d8; margin: 0 0 0.6rem; }
+.hero h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(2.8rem, 7vw, 5rem); line-height: 1; letter-spacing: -0.02em; margin: 0 0 1.25rem; }
+.hero-meta { color: #d9d3e6; margin: 0; }
+
+/* content */
+main.wrap { padding-top: 2.5rem; padding-bottom: 4rem; }
+.back { font-size: 0.95rem; margin: 0 0 1.5rem; }
+.content { max-width: 46rem; }
+.content h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(2rem, 4vw, 2.75rem); line-height: 1.15; margin: 0 0 1.25rem; }
+.content h2 { font-family: var(--serif); font-weight: 500; font-size: 1.8rem; line-height: 1.2; margin: 3rem 0 1rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
+.content h3 { font-family: var(--serif); font-weight: 600; font-size: 1.35rem; line-height: 1.25; margin: 2rem 0 0.6rem; }
+.content h4 { font-family: var(--sans); font-weight: 600; font-size: 1.05rem; margin: 1.5rem 0 0.4rem; }
+.content p { margin: 0 0 1rem; }
+.content ul, .content ol { padding-left: 1.3rem; margin: 0 0 1.25rem; }
+.content li { margin-bottom: 0.35rem; }
+.content hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
+.content em { color: var(--slate); }
+.content blockquote { margin: 1.5rem 0; padding: 0.25rem 0 0.25rem 1.25rem; border-left: 3px solid var(--accent); color: var(--slate); }
+
+.content table { border-collapse: collapse; margin: 1.5rem 0; width: 100%; font-size: 0.95rem; }
+.content th, .content td { padding: 0.55rem 0.75rem; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+.content th { font-weight: 600; border-bottom: 2px solid var(--ink); }
+.content td img { display: block; border-radius: 4px; }
+
+.content code { font-size: 0.9em; background: var(--mist); padding: 0.1em 0.35em; border-radius: 3px; }
+.content pre { background: var(--mist); padding: 1rem; overflow-x: auto; border-radius: 4px; }
+.content pre code { background: none; padding: 0; }
+.content mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
+
+/* home page: the hero already says the course name */
+.home main.wrap { padding-top: 1.5rem; }
+.home .content > h1:first-child { display: none; }
+
+/* restyle the inline "NEW" pills and callout boxes written in the pages */
+.content span[style*="border-radius:12px"] {
+  background: var(--accent) !important;
+  font-family: var(--sans);
+  font-weight: 600;
+  vertical-align: 0.15em;
+}
+.content div[style*="border-left:4px solid"] {
+  background: var(--mist) !important;
+  border-left-color: var(--accent) !important;
+  border-radius: 0 6px 6px 0 !important;
+}
+.content div[style*="border-left:4px solid"] div { color: var(--ink) !important; }
+
+/* footer */
+.site-footer { border-top: 1px solid var(--rule); background: var(--mist); padding: 2rem 0 2.5rem; color: var(--slate); font-size: 0.9rem; }
+.footer-row { display: flex; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; }
+.footer-row p { margin: 0; }
+
+@media (max-width: 700px) {
+  .site-header { position: static; }
+  nav { gap: 0.4rem 1rem; }
+  .hero { padding: 3rem 0 2.5rem; }
+  .content table { display: block; overflow-x: auto; }
+}
