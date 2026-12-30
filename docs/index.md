@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Nuclear Astrophysics (NS3035)
+description: "Lecture notes, slides and readings for Nuclear Astrophysics (NS3035) at the University of Colombo: stellar models, thermonuclear reactions, stellar burning and Big Bang nucleosynthesis."
 ---
 # Welcome to Nuclear Astrophysics 
 Course website for Nuclear Astrophysics NS 3035 (Colombo Uni, 2026)

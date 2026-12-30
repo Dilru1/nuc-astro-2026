@@ -1,3 +1,7 @@
+---
+title: "Scientific Presentations with LaTeX Beamer"
+description: "A tutorial on creating professional scientific and academic presentations with LaTeX Beamer."
+---
 # Professional Scientific Presentations with LaTeX Beamer
 LaTeX Beamer is one of the most powerful tools for creating scientific and academic presentations. Unlike traditional slide editors, Beamer allows you to create fully reproducible mathematically consistent and publication-quality presentations directly from source code. Beamer is widely used in
 

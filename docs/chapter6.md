@@ -1,3 +1,7 @@
+---
+title: "Thermonuclear Reactions III: The WKB Approximation"
+description: "The Wentzel-Kramers-Brillouin (WKB) approximation for position-dependent potentials, such as Coulomb barriers in nuclear fusion and alpha decay."
+---
 # Chapter 5: Approximation methods: Wentzel–Kramers–Brillouin (WKB)
 
 In your Quantum Chemistry class, or Quantum Mechanics class, you solved the Time Independent Schrödinger Equation (TISE) for simple systems with a constant potential ($V(x)=V_0$). However, in real *nuclear physics* and *nuclear astrophysics* problems, potentials are rarely constant. For example:

@@ -1,3 +1,7 @@
+---
+title: "Formation and Survival of Carbon-12"
+description: "Lecture slides on helium burning, the triple-alpha process, and the formation and survival of carbon-12 in stars."
+---
 # Chapter 8:  Formation and Survival of Carbon-12
 
 ### Slides

@@ -1,3 +1,7 @@
+---
+title: "Thermonuclear Reactions II: Reaction Rates"
+description: "Thermonuclear reaction rates for charged-particle, neutron-induced and gamma-induced reactions, with inverse reactions and detailed balance."
+---
 # Chapter 4: Thermonuclear Reactions II 
 This class discusses some fundamental concepts of thermonuclear reaction rates and their role in nucleosynthesis. We start by defining nuclear reaction rates and deriving the reaction-rate expressions for charged-particle reactions using the **Maxwell–Boltzmann velocity distribution**. Next we explore neutron-induced reactions, highlighting the absence of the Coulomb barrier and the importance of neutron capture in the synthesis of heavy elements through the s-process and r-process. The Maxwellian Averaged Cross Section (MACS) is derived and its significance in astrophysical reaction networks is discussed. Then, gamma-induced reactions are explored. The photon distribution in stellar plasmas is described using **Planck’s radiation law**, leading to the derivation of the photodisintegration reaction rate and the gamma-induced decay constant. The connection between radiative capture reactions and their inverse photodisintegration processes is emphasized, together with their importance in high-temperature stellar environments and explosive nucleosynthesis.
 

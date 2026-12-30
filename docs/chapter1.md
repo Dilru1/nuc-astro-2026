@@ -1,3 +1,7 @@
+---
+title: "Physics of Stars I: Stellar Models"
+description: "Lecture notes on simple stellar models: hydrostatic equilibrium, the virial theorem, the free-fall time and the onset of hydrogen burning."
+---
 # Chapter 1: Physics of Stars I
 In this class we develop the theoretical framework for modelling stars. We begin with a simple spherical stellar model and derive key concepts such as the virial theorem, hydrostatic equilibrium and the free-fall time in the non-relativistic regime.
 

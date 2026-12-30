@@ -1,3 +1,7 @@
+---
+title: "Physics of Stars III: Star Formation"
+description: "How stars form, from cold interstellar gas to stellar cores, with lecture notes, slides and the Pillars of Creation in visible and infrared light."
+---
 # Chapter 3: Star Formation
 
 This class, *Physics of Stars III* explores the star formation mechanics of stars. We focus heavily on the critical transitions from interstellar gas to active stellar cores. The topics includes initial stages of star formation within cold, dense cosmic environments, tracing how massive molecular clouds fragment and collapse under gravity to form protostars. A premier real world laboratory for these exact stellar mechanics is the *Eagle Nebula*, specifically the famous structure known as the *Pillars of Creation*. These columns of interstellar gas and dust perfectly illustrate the early stages of star formation taught in this class

@@ -1,3 +1,7 @@
+---
+title: "Big Bang Nucleosynthesis (BBN)"
+description: "How the first atomic nuclei formed in the minutes after the Big Bang, with a short introduction to cosmology and lecture slides."
+---
 # Chapter 10: Big Bang Nucleosynthesis (BBN)
 
 Building the first nuclei, with a short introduction to cosmology

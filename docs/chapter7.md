@@ -1,3 +1,7 @@
+---
+title: "Hydrostatic Burning: Hydrogen to Helium"
+description: "Hydrogen burning in stars: lecture slides on the pp chain, the CNO cycle and the Borexino solar neutrino experiment."
+---
 # Chapter 7: Hydrostatic Burning — H → He
 
 ### Slides

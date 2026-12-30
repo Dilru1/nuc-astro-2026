@@ -5,6 +5,13 @@ teacher: Dr. Dilruwan Dehiwalage Don
 department: Department of Nuclear Science, University of Colombo
 year: 2026
 
+# Public address, used for canonical links and the sitemap
+url: https://dilru1.github.io
+baseurl: /nuc-astro-2026
+
+# Google Search Console: paste only the code from the "HTML tag" method here
+google_site_verification: "Dy7asoSztxIjGoWtvxveBDJh7NheMb7yWPm79VxEBmw"
+
 # Photo behind the title on the home page (any image in docs/assets works)
 hero_image: assets/pdfs/veil.jpg
 
@@ -26,11 +33,41 @@ defaults:
       path: ""
     values:
       layout: default
+  # Placeholder and unlinked pages: ask search engines not to list them
+  - scope:
+      path: 404_work_in_progress.md
+    values:
+      noindex: true
+      sitemap: false
+  - scope:
+      path: chapter9.md
+    values:
+      noindex: true
+      sitemap: false
+  - scope:
+      path: assets/exams
+    values:
+      noindex: true
+      sitemap: false
+  # Left out of the sitemap only: Google's verification file, published papers, sample slides
+  - scope:
+      path: googled239b1df289e8a22.html
+    values:
+      sitemap: false
+  - scope:
+      path: assets/papers
+    values:
+      sitemap: false
+  - scope:
+      path: assets/class4/index.html
+    values:
+      sitemap: false
 
 plugins:
   - jekyll-optional-front-matter
   - jekyll-titles-from-headings
   - jekyll-relative-links
+  - jekyll-sitemap
 
 relative_links:
   enabled: true

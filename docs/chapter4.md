@@ -1,3 +1,7 @@
+---
+title: "Thermonuclear Reactions in Stars"
+description: "An introduction to thermonuclear reactions in stars, building on simple stellar models, with lecture notes for Nuclear Astrophysics NS3035."
+---
 # Chapter 4: Thermonuclear Reactions
 
 <div style="border-left:4px solid #4f8cff;background:#eef4ff;padding:14px 18px;margin:20px 0;border-radius:10px;">
