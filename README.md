@@ -1,18 +1,18 @@
-# NS3035 Nuclear Astrophysics, 2026
+# NS 3035 Nuclear Astrophysics
 
-Course website for Nuclear Astrophysics (NS3035), Department of Nuclear Science, University of Colombo: https://dilru1.github.io/nuc-astro-2026/
+Dilruwan Dehiwalage Don<br>
+Department of Nuclear Science, University of Colombo
 
-Taught by Dr. Dilruwan Dehiwalage Don, [OriginsML Group](https://originsml.github.io).
+**Website: https://dilru1.github.io/nuc-astro-2026/**
 
-## Site
+[![Orange clouds of gas and dust under a blue starry sky in the Carina Nebula](docs/images/carina.jpg)](https://dilru1.github.io/nuc-astro-2026/)
 
-The site is built by GitHub Pages (Jekyll) from `docs/`.
+<sub>New stars are forming in the Carina Nebula. Image: NASA, ESA, CSA, STScI</sub>
 
-- Pages: plain HTML files in `docs/`; the home page is `docs/index.html` and the lectures are `docs/2026-weekN.html`.
-- Images of the pages are in `docs/images/`; lecture notes, slides and papers are in `docs/assets/`.
-- `docs/chapterN.html` are the old lecture addresses. They forward to the new pages.
-- `docs/_layouts/default.html` and `docs/_config.yml` are used only by the Markdown pages in `docs/assets/`.
+The main aim of this course is to answer one question: where do the elements come from? We follow the story from the first three minutes after the Big Bang to what happens inside stars.
 
-## Labs
-
-Jupyter notebooks in `notebooks/` run on Binder; Python requirements are in `requirements.txt`.
+- [The story of the elements](https://dilru1.github.io/nuc-astro-2026/#story)
+- Teaching: [Course 2026](https://dilru1.github.io/nuc-astro-2026/2026.html), [Course 2027](https://dilru1.github.io/nuc-astro-2026/2027.html)
+- [Undergraduate research](https://dilru1.github.io/nuc-astro-2026/undergraduate-research.html)
+- [Apply for a project](https://dilru1.github.io/nuc-astro-2026/#apply)
+- [Cosmology in Sinhala](https://dilru1.github.io/nuc-astro-2026/#sinhala)
