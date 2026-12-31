@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Undergraduate students work with us on real research questions. The projects cover radio astronomy, nuclear astrophysics and, since Cyclone Ditwah, extreme weather in Sri Lanka. These subjects look very different, but the method is the same in all three: we run many computer simulations, train neural networks to learn from them, and use statistics to find out how far the answers can be trusted.">
+<link rel="canonical" href="https://dilru1.github.io/nuc-astro-2026/undergraduate-research.html">
+<title>Undergraduate research | Dilruwan Dehiwalage Don</title>
+<style>
+/* Computers only: full width, with text that grows with the window so that lines do not get too long */
+@media (min-width: 1025px) { body { margin: 16px 24px; font-size: clamp(16px, 1.25vw, 22px); } }
+</style>
+</head>
+
+<body bgcolor="#FFFFFF" text="#000000" link="#0000FF" alink="#FF0000" vlink="#990099">
+
+<h1>Undergraduate research</h1>
+
+<p>Undergraduate students work with us on real research questions. The projects cover radio astronomy, nuclear astrophysics and, since Cyclone Ditwah, extreme weather in Sri Lanka. These subjects look very different, but the method is the same in all three: we run many computer simulations, train neural networks to learn from them, and use statistics to find out how far the answers can be trusted.</p>
+<p>Click on a figure to enlarge it. The results on this page are preliminary.</p>
+
+<ul>
+<li><a href="#radio">Reading the epoch of reionization with the SKA</a> (Vidun Malshan)
+<li><a href="#nuclear">A neural emulator for r-process nucleosynthesis</a> (Nethmal Pasidu)
+<li><a href="#ditwah">Cyclone Ditwah: testing AI weather forecasts for Sri Lanka</a>
+<li><a href="#open">Open topics for new students</a>
+</ul>
+
+<hr>
+
+<h2 id="radio">Reading the epoch of reionization with the SKA</h2>
+
+<p><b>Student:</b> Vidun Malshan</p>
+
+<table align="right" width="38%" cellpadding="10">
+<tr><td><a href="images/ska-hydrogen-cube.webp"><img src="images/ska-hydrogen-cube.webp" width="100%" border="0" alt="Cube of simulated 21 cm signal, 300 megaparsecs on each side"></a><br>
+<i>A block of the simulated Universe, about 300 megaparsecs (one billion light years) on each side. Bright regions are neutral hydrogen. Black regions have been ionized by the first galaxies.</i></td></tr>
+</table>
+
+<p>A few hundred million years after the Big Bang, the Universe was filled with neutral hydrogen gas. Then the first stars and galaxies formed. Their ultraviolet light ionized the hydrogen around them and made bubbles of ionized gas. The bubbles grew and merged until almost all the hydrogen between the galaxies was ionized. This period is called the Epoch of Reionization, and it is one of the least explored chapters of cosmic history. Neutral hydrogen sends out radio waves with a wavelength of 21 cm. Ionized hydrogen does not. A map of the 21 cm signal therefore shows where the neutral gas was, and the bubbles appear as holes. The expansion of the Universe has stretched these waves to about two metres by the time they reach us. The Square Kilometre Array (SKA), now being built in Australia and South Africa, is designed to detect them with its low-frequency telescope, SKA-Low.</p>
+
+<p>The signal is very faint, so the first measurements will not be sharp maps. They will be power spectra, which say how strong the signal is on large and small scales. Given one power spectrum from SKA-Low, how much of the hydrogen was still neutral, and how certain can we be? We ask this for three moments in cosmic history, at redshifts of about 8.0, 7.2 and 6.6. The question and the test data come from the SKA Science Data Challenge 3b.</p>
+
+<p>There is no simple formula that turns a power spectrum into a neutral fraction, so we learn the connection from simulations. We made 1500 simulated histories of the Universe with the code 21cmFAST. Each one has different galaxies: they form stars more or less efficiently, and more or less of their light escapes. A real telescope does not see the sky perfectly. We therefore passed every simulation through a model of SKA-Low, with its field of view, the arrangement of its antennas and its noise. This model agrees with the official noise of the challenge to about 1%, and with the official signal to about 0.6%. Using different views and different noise for each simulation, we obtained 1.5 million example spectra. A neural network was then trained on these examples. It first compresses each spectrum into 32 numbers. A second part, called a normalizing flow, turns these numbers into a probability distribution. The answer is therefore not one value but a range of values, with the probability of each.</p>
+
+<p>We tested the network on 149 simulations that were not used in training. Its answers follow the true values closely. For 100 hours of observation, the typical error on the neutral fraction is about 0.016. For 1000 hours it falls to about 0.012. These numbers leave out one unusual simulation, described below. It is just as important that the uncertainties are honest. If the network gives a 68% range, the true value should be inside that range in 68% of the tests. We find 63 to 74%, depending on the redshift and the training run. The uncertainties are close to correct, but slightly too small when the three redshifts are taken together. At 100 hours the precision is the same as in the closest published study (Cerardi et al. 2026), and we used about 1200 training simulations instead of 15,900.</p>
+
+<p>One test simulation has a very slow reionization, and the network gives it a false second answer near zero. More simulations of this kind should help. So far everything has been tested on simulated data, because SKA-Low has not yet measured this signal.</p>
+
+<p><b>Methods and tools:</b> 21cmFAST, simulation-based inference, neural posterior estimation, normalizing flows, Python and PyTorch.</p>
+
+<p><a href="ska-reionization.html">More figures of this project</a></p>
+<br clear="all">
+
+<hr>
+
+<h2 id="nuclear">A neural emulator for r-process nucleosynthesis</h2>
+
+<p><b>Student:</b> Nethmal Pasidu</p>
+
+<table align="right" width="38%" cellpadding="10">
+<tr><td><a href="images/nn-emulator.webp"><img src="images/nn-emulator.webp" width="100%" border="0" alt="Diagram of five neural networks side by side, from three input numbers to 28 abundances with uncertainties"></a><br>
+<i>The machine-learning model of this project (first version). Three numbers that describe the matter enter on the left. Five neural networks, trained separately, each predict 28 abundances. Their mean is the answer, and their spread shows how uncertain it is. Bold numbers give the size of each layer.</i></td></tr>
+</table>
+
+<p>Stars make the elements up to iron by nuclear fusion. Heavier elements need another way, because fusion beyond iron costs energy. About half of them, including most of the gold and platinum, are made by rapid neutron capture, or the r-process. In matter with very many free neutrons, a nucleus can capture dozens of neutrons in about a second. It becomes very heavy and unstable, and then decays towards the stable elements that we know. In 2017, light and gravitational waves from two merging neutron stars showed that such mergers make heavy elements. We do not know whether they are the only source. Rare types of supernova may also contribute. Old, metal-poor stars offer clues. They formed when the Galaxy was young, and their atmospheres preserve the elements made by just one or a few r-process events. Their light tells us how much of each element they contain.</p>
+
+<p>What conditions made the elements that we see in these stars? Three numbers matter most: the electron fraction (how neutron-rich the matter was), the entropy (how hot it was for its density) and the expansion time (how fast it was thrown out).</p>
+
+<p>We used the reaction network WinNet, which follows 6757 kinds of nuclei and the reactions between them. We ran it for about 24,000 combinations of the three conditions, which took about 13,000 hours of computer time. This is still far too slow for a statistical analysis, because one star may contain matter with many different conditions, and we must test millions of combinations. We therefore trained neural networks to predict the result of WinNet directly. This is called an emulator. It predicts 25 elements, from strontium to platinum, and the nuclei that decay to thorium and uranium. The figure shows the first version: five networks are trained separately, and where they disagree, we know that the prediction is uncertain. With the emulator we simulated 200,000 stars, with realistic errors and missing elements. A second set of networks learned from them how to go backwards, from the elements in a star to the conditions that made them.</p>
+
+<p>The first version of the emulator has a typical error of about 30% per element on cases not used in training. This is small compared with the abundances themselves, which cover many powers of ten. A newer version first predicts the state of the matter just before the r-process begins, and then the final elements. For simulated stars, it gives the pattern of elements relative to europium to about 5%. On simulated stars, the stated uncertainties are close to correct. The most neutron-rich part of the matter can be measured partly, but the age of the star cannot be measured with the errors of today&#39;s observations. Better emulators do not change this. The limit is the information in the stars themselves. We then studied five real stars and the r-process elements of the Sun. The model reproduces many elements, including those from strontium to neodymium, osmium to platinum, and thorium. In the stars rich in r-process elements, however, it makes 2 to 12 times too much of the rare-earth elements from samarium to hafnium. The full WinNet calculations show the same problem, so the emulator is not the cause. The nuclear data that go into the calculations are the more likely reason.</p>
+
+<p>The masses and decay rates of very neutron-rich nuclei are mostly predicted by theory, because few of them have been measured. We tried other sets of nuclear data, and only one of them moved the samarium in the right direction. It closed about half of the gap, but made gadolinium worse. Old stars may therefore teach us about nuclear physics before they tell us where the elements were made.</p>
+
+<p><b>Methods and tools:</b> WinNet reaction network, deep ensembles, simulation-based inference, Markov chain Monte Carlo, Python and PyTorch.</p>
+
+<p><a href="r-process-emulator.html">More figures of this project</a></p>
+<br clear="all">
+
+<hr>
+
+<h2 id="ditwah">Cyclone Ditwah: testing AI weather forecasts for Sri Lanka</h2>
+
+
+<table align="right" width="38%" cellpadding="10">
+<tr><td><a href="images/result-ditwah-rain.webp"><img src="images/result-ditwah-rain.webp" width="100%" border="0" alt="Map of rain over Sri Lanka with the storm track along the east coast"></a><br>
+<i>Total rain over Sri Lanka from 21 to 30 November 2025. The red line is the path of the centre of the storm. Data: CHIRPS (rain) and IBTrACS (path).</i></td></tr>
+</table>
+
+<p>In late November 2025, Cyclone Ditwah caused severe floods and landslides across Sri Lanka. It was not a strong storm. Its winds reached only about 40 knots (75 km per hour). The damage came from the rain, because the storm was very slow. It moved along the east coast at about 2 metres per second, which is the speed of a fast walk, and stayed near the island for more than two days. A slow storm drops its rain on the same places for a long time. The rivers fill, the soil becomes saturated, and the hillsides begin to slide. Satellite and rain-gauge data show an average of about 330 mm of rain over the whole island in ten days, and more than 600 mm in the wettest places in the central hills.</p>
+
+<p>In the last few years, neural networks trained on decades of weather data have become as good as traditional weather models on average, and they are much faster. But averages say little about rare, dangerous events. Can these AI models forecast a slow storm near a small island? Do they predict its path, its speed and its rain?</p>
+
+<p>We are building an open dataset called SLCHB, the Sri Lanka Cyclone-Hazard Benchmark. It contains 11 storms that affected Sri Lanka or passed near it between 1983 and 2025. For each storm we collect the observed path, up to three different measurements of the rain, and weather data. For the recent storms there are also satellite radar maps of the floods. We then ran AI weather models for each storm as if it were about to happen. A new ten-day forecast starts every six hours, from seven days to one day before the storm is closest to the island. All forecasts are scored by the same computer code, and compared with simple statistical forecasts that use no AI. A forecast that cannot beat these is not useful.</p>
+
+<p>Once Ditwah had formed, the AI models followed it well. Two to three days ahead, the five models placed its centre with an average error of 60 to 115 km. The simple statistical forecast was wrong by more than 300 km. The models also moved the storm slowly, as it really did. Forecasts started before the storm existed were much less reliable. Over all 11 storms, the errors of the AI models two to three days ahead are 47 to 58% smaller than those of the simple forecast. We cannot say which model is best, because 11 storms are too few. Rain is harder. For Ditwah, the forecast totals ranged from about half to almost twice the observed rain. The observations do not agree perfectly either. The rain products differ by up to a third for Ditwah, and by much more for some other storms.</p>
+
+<p>The slowness of a storm decides how much rain falls, but it is difficult to test. Over the storms that slowed down, the AI models tend to move them slightly too fast, but the evidence is weak and simple forecasts do the same. We need more storms to be sure. The next steps are to follow the rain into the rivers and to the floods and landslides, where people are affected.</p>
+
+<p><b>Methods and tools:</b> AI weather models (FuXi, Pangu-Weather, GraphCast, Aurora, SFNO), satellite rain and radar data, forecast verification, Python.</p>
+
+<br clear="all">
+
+<hr>
+
+<h2 id="open">Open topics for new students</h2>
+
+<ul>
+<li><b>Finding radio interference.</b> Separate satellites, phones and radar from the sky in telescope data. <i>Methods: Image segmentation, anomaly detection.</i>
+<li><b>Pulsars and fast radio bursts.</b> Pick out rare astrophysical signals among many false candidates. <i>Methods: Classification, imbalanced data, time series.</i>
+<li><b>Classifying radio galaxies.</b> Sort galaxies by the shape of their jets and lobes in survey images. <i>Methods: Convolutional networks, self-supervised learning.</i>
+<li><b>Sharper radio images.</b> Recover the sky from incomplete interferometer measurements. <i>Methods: Inverse problems, generative models.</i>
+<li><b>Removing foregrounds from 21 cm maps.</b> Uncover the faint hydrogen signal behind our own bright Galaxy. <i>Methods: Gaussian processes, component separation.</i>
+<li><b>Cosmology from maps.</b> Measure cosmological parameters from simulated maps of matter. <i>Methods: Simulation-based inference, neural summaries.</i>
+<li><b>Big Bang nucleosynthesis with uncertainties.</b> Carry reaction-rate errors through to the abundances of the light elements. <i>Methods: Monte Carlo, Bayesian inference.</i>
+</ul>
+
+<p>To join a project, see <a href="index.html#apply">how to apply</a>.</p>
+
+<hr>
+
+<p><a href="2026.html">Course 2026</a> |
+<a href="2027.html">Course 2027</a> |
+<a href="undergraduate-research.html">Undergraduate research</a> |
+<a href="https://github.com/Dilru1/nuc-astro-2026">Course repository on GitHub</a></p>
+
+<p><center>
+<a href="index.html">Dilruwan Dehiwalage Don's Home Page</a>
+</center></p>
+
+<p>Dilruwan Dehiwalage Don, Department of Nuclear Science, University of Colombo</p>
+
+</body>
+</html>

@@ -39,10 +39,10 @@ defaults:
     values:
       noindex: true
       sitemap: false
+  # Old lecture addresses, which forward to the new pages
   - scope:
-      path: chapter9.md
+      path: "chapter*.html"
     values:
-      noindex: true
       sitemap: false
   - scope:
       path: assets/exams

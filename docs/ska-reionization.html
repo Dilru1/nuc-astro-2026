@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Inferring how much hydrogen was still neutral in the young Universe from simulated SKA-Low radio data.">
+<link rel="canonical" href="https://dilru1.github.io/nuc-astro-2026/ska-reionization.html">
+<title>Reading the epoch of reionization with the SKA | Dilruwan Dehiwalage Don</title>
+<style>
+/* Computers only: full width, with text that grows with the window so that lines do not get too long */
+@media (min-width: 1025px) { body { margin: 16px 24px; font-size: clamp(16px, 1.25vw, 22px); } }
+</style>
+</head>
+
+<body bgcolor="#FFFFFF" text="#000000" link="#0000FF" alink="#FF0000" vlink="#990099">
+
+<h1>Reading the epoch of reionization with the SKA</h1>
+
+<p><b>Student:</b> Vidun Malshan</p>
+
+<p>The first galaxies ionized the hydrogen between them. Radio telescopes can follow this change through the 21 cm line of neutral hydrogen. Given a 21 cm power spectrum from SKA-Low, how much of the hydrogen was still neutral, and how certain can we be?</p>
+
+<p>The work has 4 steps:</p>
+
+<ol>
+<li><b>Simulate.</b> Generate many possible reionization histories with 21cmFAST.
+<li><b>Observe.</b> Add the telescope beam, sampling and noise, so that each simulation looks like SKA-Low data.
+<li><b>Learn.</b> Train neural networks to turn power spectra into probability distributions for the neutral fraction.
+<li><b>Check.</b> Test on unseen simulations that the stated uncertainties are correct.
+</ol>
+
+<p><b>Methods and tools:</b> Simulation-based inference, Normalizing flows, 21cmFAST, SKA Science Data Challenge 3b</p>
+
+<p>The full description and the results are on the <a href="undergraduate-research.html#radio">undergraduate research</a> page.</p>
+
+<h2>Figures</h2>
+
+<p><a href="images/ska-21cm-panorama.webp"><img src="images/ska-21cm-panorama.webp" width="60%" border="0" alt="Two long maps against distance, showing the neutral fraction of hydrogen and the 21 cm signal"></a><br>
+<i>A slice through a simulated Universe: (a) neutral fraction of hydrogen and (b) brightness temperature of the 21 cm signal. Time runs from right to left: hydrogen is mostly neutral on the right, and almost fully ionized on the left.</i></p>
+
+<p><a href="images/ska-hydrogen-cube.webp"><img src="images/ska-hydrogen-cube.webp" width="60%" border="0" alt="Cube of simulated 21 cm signal, 300 megaparsecs on each side"></a><br>
+<i>A block of the simulated Universe about 300 megaparsecs on each side. Bright regions are neutral hydrogen; black regions have been ionized by the first galaxies. Simulated with 21cmFAST.</i></p>
+
+
+<hr>
+
+<p><a href="2026.html">Course 2026</a> |
+<a href="2027.html">Course 2027</a> |
+<a href="undergraduate-research.html">Undergraduate research</a> |
+<a href="https://github.com/Dilru1/nuc-astro-2026">Course repository on GitHub</a></p>
+
+<p><center>
+<a href="index.html">Dilruwan Dehiwalage Don's Home Page</a>
+</center></p>
+
+<p>Dilruwan Dehiwalage Don, Department of Nuclear Science, University of Colombo</p>
+
+</body>
+</html>

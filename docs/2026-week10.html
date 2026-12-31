@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A first look at cosmology. As the young Universe expanded and cooled, protons and neutrons joined to form the lightest nuclei. We show why this started only after about three minutes, and why it left about 75% hydrogen and 25% helium by mass. The lecture page contains the full notes with the equations.">
+<link rel="canonical" href="https://dilru1.github.io/nuc-astro-2026/2026-week10.html">
+<title>Week 10: Big Bang nucleosynthesis | Dilruwan Dehiwalage Don</title>
+<style>
+/* Computers only: full width, with text that grows with the window so that lines do not get too long */
+@media (min-width: 1025px) { body { margin: 16px 24px; font-size: clamp(16px, 1.25vw, 22px); } }
+</style>
+</head>
+
+<body bgcolor="#FFFFFF" text="#000000" link="#0000FF" alink="#FF0000" vlink="#990099">
+
+<h1>Week 10: Big Bang nucleosynthesis</h1>
+
+<p><a href="2026.html">NS 3035 Nuclear Astrophysics 2026</a></p>
+
+<p>Building the first nuclei, with a short introduction to cosmology</p>
+<h3>Slides</h3>
+<h4>BBN</h4>
+<p><a href="https://dilru1.github.io/nuc-astro-2026/assets/class10/bbn.pdf">BBN</a></p>
+<table align="right" width="38%" cellpadding="10"><tr><td><a href="images/cosmic-web-simulation.webp"><img src="images/cosmic-web-simulation.webp" width="100%" border="0" alt="The cosmic web"></a><br><i>The cosmic web.</i></td></tr></table>
+<p>This is our first look at physical cosmology: how the young Universe expanded, cooled, and built the first atomic nuclei from raw thermodynamics. Within the first few minutes after the Big Bang, protons and neutrons fused into the lightest elements, fixing the roughly 75% hydrogen and 25% helium composition we still see today. Reproducing that ratio from known nuclear physics is the goal of this chapter.</p>
+<h2>A short introduction to cosmology</h2>
+<p>Cosmology studies the Universe as a whole. It rests on the Cosmological Principle: on large scales the Universe is homogeneous and isotropic, and the same laws hold everywhere.</p>
+<p>Four facts point to an expanding, cooling Universe with a hot start</p>
+<ol>
+<li>Distant galaxies are redshifted, so space expands.</li>
+<li>Matter is about 75% H and 25% He by mass, so the past was hot and dense.</li>
+<li>The sky glows with the CMB, a 2.7 K black body, a relic of a hot equilibrium.</li>
+<li>Gas at high redshift is measurably hotter.</li>
+</ol>
+<p><strong>Redshift and scale factor.</strong> A line emitted at <i>λ</i><sub><i>e</i></sub> is seen at longer <i>λ</i><sub><i>o</i></sub>, with redshift <i>z</i> = (<i>λ</i><sub><i>o</i></sub>−<i>λ</i><sub><i>e</i></sub>)/<i>λ</i><sub><i>e</i></sub>. This is not a Doppler shift; wavelengths stretch with space itself. All distances grow with one scale factor <i>a</i>(<i>t</i>), set to <i>a</i> = 1 today, and photons stretch the same way:</p>
+<center><img src="images/equation-week10-1.svg" width="75" border="0" alt="1+z=\frac{1}{a}."></center>
+<p>So measuring <i>z</i> tells us the size of the Universe when the light left, making redshift a clock (recombination sits at <i>z</i> ≃ 1100).</p>
+<p><strong>Content.</strong> Today's budget is about 68% dark energy, 27% dark matter, 5% baryons, and a trace of radiation. For BBN only two things matter: the radiation that dominated the early Universe, and the baryons whose nuclei we build.</p>
+<p><strong>Expansion and temperature.</strong> Radiation dilutes fastest (∝ <i>a</i><sup>−4</sup>), so it dominates at the earliest times. Then <i>a</i> ∝ √<i>t</i> and the temperature falls as <i>T</i> = <i>T</i><sub>0</sub>/<i>a</i>, giving</p>
+<center><img src="images/equation-week10-2.svg" width="98" border="0" alt="k_BT\sim\frac{1\text{ MeV}}{\sqrt{t(\text{s})}}."></center>
+<p>So <i>t</i> ~ 1 s means <i>k</i><sub><i>B</i></sub><i>T</i> ~ 1 MeV, the scale of nuclear and weak physics. That is why BBN happens when it does.</p>
+<h2>Equilibrium and freeze-out</h2>
+<p>Two effects change the number density of any species: expansion, which dilutes it slowly, and reactions, which pull it toward equilibrium at rate Γ. Together:</p>
+<center><img src="images/equation-week10-3.svg" width="177" border="0" alt="\frac{dn}{dt}=-3Hn-\Gamma(n-n_e)."></center>
+<p>When Γ ≫ <i>H</i> reactions win and <i>n</i> tracks equilibrium. When Γ ≪ <i>H</i> expansion wins and the abundance freezes. Since Γ falls faster than <i>H</i>, every species eventually freezes out, leaving a relic set by the conditions at freeze-out. BBN is a sequence of three such freeze-outs.</p>
+<p>The key number is the baryon-to-photon ratio,</p>
+<center><img src="images/equation-week10-4.svg" width="141" border="0" alt="\eta=\frac{n_b}{n_\gamma}\sim5\times10^{-10},"></center>
+<p>about one baryon per billion photons. Its smallness will delay nucleosynthesis. Both BBN and the CMB measure <i>η</i> independently and agree.</p>
+<h2>Three freeze-outs</h2>
+<p>Everything below is set in motion around <i>k</i><sub><i>B</i></sub><i>T</i> ~ 1 MeV, <i>t</i> ~ 1 s.</p>
+<p><strong>1. Neutrinos decouple.</strong> Weak reactions can no longer hold neutrinos in the bath, so they freeze out while still relativistic and stay abundant. Just after, <i>e</i><sup>+</sup><i>e</i><sup>−</sup> pairs annihilate and heat the photons but not the decoupled neutrinos, leaving the neutrino background slightly colder:</p>
+<center><img src="images/equation-week10-5.svg" width="186" border="0" alt="T_\nu=\left(\tfrac{4}{11}\right)^{1/3}T_\gamma\simeq1.95\text{ K}."></center>
+<p>This relic is predicted but not yet directly detected. Its energy density adds to <i>H</i>, so BBN counts neutrino species and finds <i>N</i><sub>eff</sub> ≃ 3.</p>
+<p><strong>2. The n/p ratio freezes.</strong> Protons and neutrons interconvert by weak reactions, holding <i>n</i>/<i>p</i> ≃ exp(−Δ<i>m</i> <i>c</i><sup>2</sup>/<i>k</i><sub><i>B</i></sub><i>T</i>) with Δ<i>m</i> <i>c</i><sup>2</sup> ≃ 1.29 MeV. The weak rates freeze at <i>k</i><sub><i>B</i></sub><i>T</i> ~ 0.8 MeV, locking in <i>n</i>/<i>p</i> ≃ 1/6. Free neutrons then decay (lifetime about 15 min), so by the time fusion starts the ratio has drifted to <i>n</i>/<i>p</i> ≃ 1/7.</p>
+<p><strong>3. Helium follows directly.</strong> Almost every surviving neutron ends up in helium-4, so</p>
+<center><img src="images/equation-week10-6.svg" width="176" border="0" alt="Y_p=\frac{2(n/p)}{1+n/p}=\frac{2/7}{8/7}=0.25."></center>
+<p>The famous 25% helium is just the frozen neutron-to-proton ratio.</p>
+<h2>The deuterium bottleneck</h2>
+<p>Every route to helium runs through deuterium (<i>p</i> + <i>n</i> → <i>D</i>+γ, binding energy 2.2 MeV). No deuterium means no helium. Although <i>k</i><sub><i>B</i></sub><i>T</i> drops below 2.2 MeV already at <i>t</i> ~ 1 s, deuterium still cannot form, because there are a billion photons per baryon and the high-energy tail of the bath keeps breaking it apart. Only when <i>k</i><sub><i>B</i></sub><i>T</i> falls to about 0.07 MeV, at <i>t</i> ~ 3 min, does deuterium survive. This is the deuterium bottleneck. Once it breaks, fusion runs quickly and sweeps neutrons into <sup>4</sup>He, giving about 75% H and 25% He by mass, matching observations.</p>
+<p>Fusion then stops: no stable nuclei exist at mass 5 or 8, and the Universe is too cold and dilute to bridge the gap. Heavier elements wait for stars. Small traces survive: <i>D</i>/<i>H</i> ~ 10<sup>−5</sup>, <sup>3</sup>He/<i>H</i> ~ 10<sup>−5</sup>, <sup>7</sup>Li/<i>H</i> ~ 10<sup>−10</sup>.</p>
+<h2>Observations and significance</h2>
+<p>From one parameter, <i>η</i>, BBN predicts all light-element abundances. Helium depends weakly on <i>η</i>; deuterium depends steeply, making it an excellent baryometer. Measurements give <i>Y</i><sub><i>p</i></sub> ≃ 0.245 and <i>D</i>/<i>H</i> ≃ 2.5 × 10<sup>−5</sup>. Both BBN (at <i>t</i> ~ 3 min) and the Planck CMB (at <i>t</i> ~ 380,000 yr) give Ω<sub><i>b</i></sub><i>h</i><sup>2</sup> ≃ 0.022: independent clocks, one answer.</p>
+<p>One tension remains, the lithium problem: BBN predicts about three times more <sup>7</sup>Li than is seen in old halo stars. The cause (stellar depletion, nuclear rates, or new physics) is still open.</p>
+<h2>Summary</h2>
+<table border="1" cellpadding="6">
+<thead>
+<tr>
+<th>Time</th>
+<th><i>k</i><sub><i>B</i></sub><i>T</i></th>
+<th>Event</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>~1 s</td>
+<td>~1 MeV</td>
+<td>neutrinos decouple; n/p freezes at 1/6</td>
+</tr>
+<tr>
+<td>1 s to 3 min</td>
+<td>MeV to 0.1 MeV</td>
+<td>neutrons decay: n/p goes to 1/7</td>
+</tr>
+<tr>
+<td>~3 min</td>
+<td>~0.07 MeV</td>
+<td>deuterium bottleneck breaks</td>
+</tr>
+<tr>
+<td>~3 to 20 min</td>
+<td></td>
+<td>fusion builds <sup>4</sup>He plus traces</td>
+</tr>
+<tr>
+<td>end</td>
+<td></td>
+<td>about 75% H, 25% He by mass</td>
+</tr>
+</tbody>
+</table>
+<p>Key points: the early Universe was hot, dense, and radiation-dominated with <i>a</i> ∝ √<i>t</i>; freeze-out governs everything; two frozen numbers (<i>η</i> ~ 5 × 10<sup>−10</sup> and <i>n</i>/<i>p</i> ≃ 1/7) set the outcome; helium comes out at <i>Y</i><sub><i>p</i></sub> ≃ 0.25; and the results agree with the CMB.</p>
+<p>References: Weinberg, <em>Cosmology</em>; Kolb &amp; Turner, <em>The Early Universe</em>; Peacock, <em>Cosmological Physics</em>; PDG Big-Bang Nucleosynthesis review (pdg.lbl.gov).</p>
+
+<br clear="all">
+
+<p><a href="2026-week9.html">Previous: week 9, Formation and survival of carbon-12</a></p>
+
+<hr>
+
+<p><a href="2026.html">Course 2026</a> |
+<a href="2027.html">Course 2027</a> |
+<a href="undergraduate-research.html">Undergraduate research</a> |
+<a href="https://github.com/Dilru1/nuc-astro-2026">Course repository on GitHub</a></p>
+
+<p><center>
+<a href="index.html">Dilruwan Dehiwalage Don's Home Page</a>
+</center></p>
+
+<p>Dilruwan Dehiwalage Don, Department of Nuclear Science, University of Colombo</p>
+
+</body>
+</html>

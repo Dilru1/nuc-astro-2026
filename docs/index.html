@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The main aim of this course is to answer one question: where do the elements come from? We follow the story from the first three minutes after the Big Bang to what happens inside stars.">
+<link rel="canonical" href="https://dilru1.github.io/nuc-astro-2026/">
+<meta name="google-site-verification" content="Dy7asoSztxIjGoWtvxveBDJh7NheMb7yWPm79VxEBmw">
+<title>NS 3035 Nuclear Astrophysics | Dilruwan Dehiwalage Don</title>
+<style>
+/* Computers only: full width, with text that grows with the window so that lines do not get too long */
+@media (min-width: 1025px) { body { margin: 16px 24px; font-size: clamp(16px, 1.25vw, 22px); } }
+</style>
+<style>
+/* Slideshow. Without JavaScript, the five pictures appear one below the other. */
+#story { max-width: 900px; }
+#story figure { margin: 0 0 16px; }
+#story img { display: block; width: 100%; aspect-ratio: 2000 / 1158; object-fit: contain; background: #000; }
+#story figcaption { margin-top: 10px; }
+#story .play { display: grid; }
+#story .play figure { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity 1s, visibility 1s; }
+#story .play .on { opacity: 1; visibility: visible; }
+#steps button { font: inherit; color: #0000FF; background: none; border: 0; padding: 4px 0; margin-right: 14px; text-decoration: underline; cursor: pointer; }
+#steps [aria-current] { color: #000; font-weight: bold; text-decoration: none; }
+/* Red NEW badges: glow all the time, shake for a moment every 3 seconds */
+.new { display: inline-block; margin: 0 4px; padding: 1px 7px; border-radius: 3px; background: #CC0000; color: #FFF; font-size: 13px; font-weight: bold; animation: glow 1.5s ease-in-out infinite alternate, shake 3s linear infinite; }
+@keyframes glow { from { box-shadow: 0 0 2px #CC000080; } to { box-shadow: 0 0 12px 2px #FF2020; } }
+@keyframes shake { 0%, 80%, 100% { transform: none; } 83%, 89%, 95% { transform: translateX(-2px) rotate(-3deg); } 86%, 92%, 98% { transform: translateX(2px) rotate(3deg); } }
+/* Text and picture side by side, both with the same height; on phones the picture is above the text */
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; max-width: 1100px; margin-bottom: 36px; }
+.pair h3, .pair .text > :last-child { margin: 0; }
+.pair p { margin: 1em 0; }
+.pic { position: relative; min-height: 240px; overflow: hidden; }
+.pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.chart { border: 1px solid #CCC; }
+.chart img { object-fit: contain; padding: 4px; box-sizing: border-box; }
+.pic .credit { position: absolute; right: 0; bottom: 0; padding: 2px 7px; background: #000000A0; color: #FFF; font-size: 11px; text-decoration: none; }
+/* Cosmology in Sinhala: two tiles side by side, title above and text below; one column on phones */
+.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
+.tiles > div { display: grid; grid-template-rows: subgrid; grid-row: span 4; }
+.tiles h3 { align-self: end; margin: 0 0 12px; }
+.tiles img { display: block; width: 100%; aspect-ratio: 1200 / 486; object-fit: cover; border: 1px solid #CCC; box-sizing: border-box; }
+.tiles img[src$=".svg"] { object-fit: contain; padding: 12px; }
+.tiles p { margin: 12px 0 0; }
+.tiles + p { margin-top: 28px; }
+@media (max-width: 600px) { .tiles { grid-template-columns: 1fr; } .tiles > div + div { margin-top: 28px; } }
+@media (max-width: 600px) { .pair { grid-template-columns: 1fr; gap: 12px; } .pic { order: -1; min-height: 0; } .pic img { position: static; display: block; height: auto; } }
+@media (prefers-reduced-motion: reduce) { #story .play figure { transition: none; } .new { animation: none; } }
+/* Computers only: a more compact page, with the slideshow text beside the picture */
+@media (min-width: 1025px) {
+  #story { max-width: none; }
+  #story figure { display: grid; grid-template-columns: 50% 1fr; gap: 32px; align-items: center; margin: 0 0 16px; }
+  #story figcaption { margin: 0; }
+}
+@media (min-width: 1000px) {
+  .pair { gap: 24px; margin-bottom: 22px; }
+  .pic { min-height: 210px; }
+}
+@media (min-width: 1025px) {
+  .pair { grid-template-columns: 1fr 40%; max-width: none; gap: 32px; margin-bottom: 32px; }
+}
+</style>
+</head>
+
+<body bgcolor="#FFFFFF" text="#000000" link="#0000FF" alink="#FF0000" vlink="#990099">
+
+<h1>NS 3035 Nuclear Astrophysics</h1>
+
+<p>Dilruwan Dehiwalage Don<br>
+Department of Nuclear Science, University of Colombo</p>
+
+<ul>
+<li><a href="#course">The story of the elements</a>
+<li>Teaching: <a href="2026.html">Course 2026</a>, <a href="2027.html">Course 2027</a> <span class="new">NEW</span>
+<li>Undergraduate Research: <a href="#research">themes</a>, <a href="#methods">our approaches</a>, <a href="undergraduate-research.html">student projects</a> <span class="new">NEW</span>
+<li><a href="#apply">Apply for a project</a>
+<li><a href="#sinhala">Cosmology in Sinhala</a>
+</ul>
+
+<hr>
+
+<h2 id="course">The story of the elements</h2>
+
+<p>The main aim of this course is to answer one question: where do the elements come from? We follow the story from the first three minutes after the Big Bang to what happens inside stars.</p>
+
+<div id="story">
+<p id="steps" hidden><button type="button">The first three minutes</button>
+<button type="button">Stars are born</button>
+<button type="button">Inside stars</button>
+<button type="button">Stars explode</button>
+<button type="button">The heaviest elements</button>
+<button type="button" id="pause">Pause</button></p>
+<div id="slides">
+<figure><a href="images/oldest-light.jpg"><img src="images/oldest-light.jpg" alt="Oval map of the whole sky in blue and orange speckles, the oldest light in the Universe"></a>
+<figcaption><b>The first three minutes.</b> Within minutes of the Big Bang, protons and neutrons fuse into the first light nuclei: mostly helium, with traces of deuterium and lithium. The map shows the oldest light we can see, released about 370,000 years later. Almost nothing heavier formed at this time, because the Universe expanded and cooled too quickly. <i>Image: <a href="https://photojournal.jpl.nasa.gov/catalog/PIA16873">ESA and the Planck Collaboration (NASA image PIA16873)</a>.</i></figcaption></figure>
+<figure><a href="images/carina.jpg"><img src="images/carina.jpg" alt="Orange clouds of gas and dust under a blue starry sky in the Carina Nebula"></a>
+<figcaption><b>Stars are born.</b> Gravity pulls clouds of hydrogen and helium together until they collapse into stars. New stars are forming here, in the Carina Nebula. The light and winds of the brightest young stars shape the clouds around them. <i>Image: NASA, ESA, CSA, STScI.</i></figcaption></figure>
+<figure><a href="images/story-sun.jpg"><img src="images/story-sun.jpg" alt="The Sun in ultraviolet light, with bright active regions and loops at its edge"></a>
+<figcaption><b>Inside stars.</b> Fusion turns hydrogen into helium, as in our Sun today. More massive stars go further and make carbon, oxygen and heavier elements up to iron. Each new stage needs a higher temperature and lasts for a shorter time. <i>Image: <a href="https://photojournal.jpl.nasa.gov/catalog/PIA26681">NASA/GSFC/Solar Dynamics Observatory</a>.</i></figcaption></figure>
+<figure><a href="images/story-crab.jpg"><img src="images/story-crab.jpg" alt="The Crab Nebula, a glowing cloud with red and green filaments"></a>
+<figcaption><b>Stars explode.</b> Massive stars end as supernovae and throw their elements into space. The Crab Nebula is what remains of an explosion seen in the year 1054. The next stars and planets form from this enriched gas. <i>Image: <a href="https://www.eso.org/public/images/eso9948f/">ESO</a>.</i></figcaption></figure>
+<figure><a href="images/story-neutron-stars.jpg"><img src="images/story-neutron-stars.jpg" alt="Artist&#39;s impression of two bright blue neutron stars merging"></a>
+<figcaption><b>The heaviest elements.</b> When two neutron stars merge, rapid neutron capture builds heavy elements such as gold and platinum. In 2017, light and gravitational waves from such a merger were observed together for the first time. This is an artist&#39;s impression. <i>Image: <a href="https://www.eso.org/public/images/eso1733s/">ESO/L. Calçada/M. Kornmesser</a>.</i></figcaption></figure>
+</div>
+</div>
+<script>
+{
+const slides = document.getElementById('slides'), steps = document.getElementById('steps'), pause = document.getElementById('pause');
+const pics = [...slides.children], names = [...steps.children].slice(0, -1);
+let at = 0, playing = !matchMedia('(prefers-reduced-motion: reduce)').matches, timer;
+function show(n) {
+  at = n % pics.length;
+  pics.forEach((p, i) => p.classList.toggle('on', i === at));
+  names.forEach((b, i) => i === at ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current'));
+  run();
+}
+function run() {
+  clearTimeout(timer);
+  pause.textContent = playing ? 'Pause' : 'Play';
+  // 8 seconds per picture; waits while the mouse is on the slide, so the text can be read
+  if (playing) timer = setTimeout(() => slides.matches(':hover') ? run() : show(at + 1), 8000);
+}
+names.forEach((b, i) => b.onclick = () => show(i));
+pause.onclick = () => { playing = !playing; run(); };
+slides.className = 'play';
+steps.hidden = false;
+show(0);
+}
+</script>
+
+<hr>
+
+<h2 id="teaching">Teaching</h2>
+
+<ul>
+<li><a href="2027.html">NS 3035 Nuclear Astrophysics 2027</a> (upcoming). The outline and dates have not been published yet.
+<li><a href="2026.html">NS 3035 Nuclear Astrophysics 2026</a> (materials online). Stellar models, thermonuclear reactions, stellar burning and Big Bang nucleosynthesis.
+</ul>
+
+<hr>
+
+<h2 id="research">Undergraduate Research</h2>
+
+<div class="pair">
+<div class="text"><h3>Nuclear astrophysics and machine learning</h3>
+<p>About half of the elements heavier than iron, such as gold, platinum and uranium, form by rapid neutron capture, or the r-process. In about a second, a nucleus can capture dozens of neutrons. It becomes heavy and unstable, and then decays towards the stable elements that we know. This process is linked to the last stages in the life of massive stars and to the neutron stars they leave behind. Neutron-star mergers are one confirmed site, but we do not know whether they are the only one.</p>
+<p>Old, metal-poor stars preserve the elements made by just one or a few of these events. We ask: what conditions made the elements we see in them? To find out, we compare the stars with thousands of nuclear reaction calculations.</p>
+<p><a href="undergraduate-research.html#nuclear">See the student project on this theme</a></p></div>
+<div class="pic"><a href="images/nebula.jpg"><img src="images/nebula.jpg" alt="The nebulae NGC 2014, in red, and NGC 2020, in blue"></a>
+<a class="credit" href="https://esahubble.org/images/heic2007a/">NASA, ESA, and STScI</a></div>
+</div>
+
+<div class="pair">
+<div class="text"><h3>Radio astronomy and cosmology</h3>
+<p>The first galaxies filled the young Universe with light that ionized the hydrogen between them. This period, the Epoch of Reionization, is one of the least explored chapters of cosmic history. Neutral hydrogen sends out radio waves with a wavelength of 21 cm, and ionized hydrogen does not, so a map of this signal shows where the first galaxies had already changed the gas. The Square Kilometre Array (SKA) is being built to detect this very faint signal.</p>
+<p>We ask: what can this signal tell us about the first galaxies, and when did reionization happen? To find out, we simulate many possible histories of the Universe and what the SKA would see in each one.</p>
+<p><a href="undergraduate-research.html#radio">See the student project on this theme</a></p></div>
+<div class="pic"><a href="images/radio-telescopes.jpg"><img src="images/radio-telescopes.jpg" alt="Radio telescopes at night"></a>
+<a class="credit" href="https://www.eso.org/public/images/ann13016a/">ESO/C. Malin (christophmalin.com)</a></div>
+</div>
+
+<hr>
+
+<h2 id="methods">Our approaches</h2>
+
+<div class="pair">
+<div class="text"><h3>Bayesian statistics</h3>
+<p>Bayesian statistics combines what we already know (the prior) with what the data say (the likelihood). The result, the posterior, gives the probability of every possible answer, so each measurement comes with an honest uncertainty. When there are many unknowns, methods such as Markov chain Monte Carlo explore the posterior step by step. The same approach lets us compare different models of the same data.</p>
+<p>We use it to find which conditions of the ejected matter explain the elements in an old star, and how much hydrogen was still neutral during reionization. For the matter that made the elements, the unknowns include its electron fraction, its entropy and its expansion time.</p></div>
+<div class="pic chart"><a href="images/bayes-methods-overview.webp"><picture>
+<source media="(min-width: 1251px)" srcset="images/thumb-bayes-wide.webp"><source media="(min-width: 1000px)" srcset="images/thumb-bayes-middle.webp"><source media="(min-width: 601px)" srcset="images/thumb-bayes-square.webp">
+<img src="images/bayes-methods-overview.webp" alt="Six panels: prior and posterior, normalizing flow, MCMC chains, joint posterior, and two calibration tests"></picture></a></div>
+</div>
+
+<div class="pair">
+<div class="text"><h3>Simulation-based inference</h3>
+<p>Often we can simulate a process but cannot write a simple formula that links theory to data. Simulation-based inference runs many simulations with different parameters, and a neural network learns from them which parameters could have produced a given observation. Repeating the analysis on simulations with known answers shows whether the uncertainties can be trusted.</p>
+<p>We use it to turn simulated SKA power spectra into probability distributions for the neutral fraction of hydrogen. We pass 1500 simulated histories of the Universe through a model of SKA-Low and its noise. A network compresses each power spectrum into 32 numbers, and a normalizing flow turns these into the final answer.</p></div>
+<div class="pic chart"><a href="images/bayes-simulation-based-inference.webp"><picture>
+<source media="(min-width: 1251px)" srcset="images/thumb-sbi-wide.webp"><source media="(min-width: 1000px)" srcset="images/thumb-sbi-middle.webp"><source media="(min-width: 601px)" srcset="images/thumb-sbi-square.webp">
+<img src="images/bayes-simulation-based-inference.webp" alt="Diagram in four steps: simulate, compress, infer and validate"></picture></a></div>
+</div>
+
+<div class="pair">
+<div class="text"><h3>Deep learning</h3>
+<p>Deep learning trains neural networks with many layers to find patterns in large sets of examples. A trained network can extract information from images, maps and spectra, or replace a slow calculation with a fast approximation, called an emulator. Training several networks separately and comparing their answers shows where they are unsure.</p>
+<p>We use it to predict r-process abundances without running the full reaction network each time, and to extract information from three-dimensional maps of the 21 cm signal. The r-process emulator learned from about 24,000 calculations, which took about 13,000 hours of computer time. We test it on cases that it has not seen before.</p></div>
+<div class="pic chart"><a href="images/nn-3d-cnn.webp"><picture>
+<source media="(min-width: 1251px)" srcset="images/thumb-cnn-wide.webp"><source media="(min-width: 1000px)" srcset="images/thumb-cnn-middle.webp"><source media="(min-width: 601px)" srcset="images/thumb-cnn-square.webp">
+<img src="images/nn-3d-cnn.webp" alt="Diagram of a 3D convolutional network that turns 21 cm cubes into four learned numbers"></picture></a></div>
+</div>
+
+<hr>
+
+<h2 id="projects">Student projects 2027</h2>
+
+<ul>
+<li><a href="undergraduate-research.html#radio">Cosmology</a>. Ongoing, Colombo.
+<li><a href="undergraduate-research.html#nuclear">Nuclear astrophysics</a>. Ongoing, Colombo.
+<li><a href="undergraduate-research.html#ditwah">Machine learning and statistics</a>. Ongoing.
+</ul>
+
+<hr>
+
+<h2 id="apply">Apply for a project</h2>
+
+<p>Choose one of the open topics, or suggest your own idea within the themes above. Then send an email with:</p>
+
+<ul>
+<li>the topic you are interested in, and why
+<li>your year of study and the relevant courses you have taken
+<li>any programming experience (beginners are welcome)
+</ul>
+
+<p>Email: <a href="mailto:dilruwan.dehiwalage-don@obspm.fr?subject=Application%20for%20an%20undergraduate%20project">dilruwan.dehiwalage-don@obspm.fr</a> or <a href="mailto:dilrushanaka@gmail.com?subject=Application%20for%20an%20undergraduate%20project">dilrushanaka@gmail.com</a></p>
+
+<p><a href="undergraduate-research.html#open">See the open topics</a></p>
+
+<hr>
+
+<h2 id="sinhala">Cosmology in Sinhala</h2>
+
+<p>Open projects that make it easier to learn and write about cosmology in Sinhala.</p>
+
+<div class="tiles">
+<div>
+<h3>Vishva Vidyava: cosmology animations (<span lang="si">විශ්ව විද්‍යාව</span>)</h3>
+<a href="https://dilru1.github.io/vishva-vidyava/"><img src="images/vishva-vidyava.jpg" alt="Frames from the animations, including the cosmic web, spiral galaxies and particles in the early Universe"></a>
+<p>A set of 39 short animations that explain cosmology, from the scale of the Universe and the first helium to the cosmic microwave background, dark matter and the first stars. The pages are in Sinhala and English.</p>
+<p><a href="https://dilru1.github.io/vishva-vidyava/">Watch the animations</a> | <a href="https://github.com/Dilru1/vishva-vidyava">GitHub</a></p>
+</div>
+<div>
+<h3>luasinhala: write Sinhala in LaTeX (<span lang="si">සිංහල</span>)</h3>
+<a href="https://dilru1.github.io/luasinhala/"><img src="images/luasinhala-logo.svg" alt="The luasinhala logo, showing the letters si turning into Sinhala script"></a>
+<p>A LuaLaTeX package that turns Sinhala typed phonetically, as on a phone, into proper Sinhala script. It comes with templates for a thesis, article, slides and flyer, and works on Overleaf.</p>
+<p><a href="https://dilru1.github.io/luasinhala/">Website and templates</a> | <a href="https://github.com/Dilru1/luasinhala">GitHub</a></p>
+</div>
+</div>
+
+<p><b>Collaboration welcome.</b> You can help with translation, new animations, code or testing: open an issue on the GitHub page of either project.</p>
+
+<hr>
+
+<p>Dilruwan Dehiwalage Don, Department of Nuclear Science, University of Colombo</p>
+
+</body>
+</html>

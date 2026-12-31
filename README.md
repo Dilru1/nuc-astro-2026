@@ -8,10 +8,10 @@ Taught by Dr. Dilruwan Dehiwalage Don, [OriginsML Group](https://originsml.githu
 
 The site is built by GitHub Pages (Jekyll) from `docs/`.
 
-- Pages: one Markdown file per week (`docs/chapterN.md`); the home page is `docs/index.md`.
-- Look: `docs/_layouts/default.html` and `docs/assets/theme/course.css`, in the OriginsML style.
-- Settings: `docs/_config.yml` (course title, teacher, the photo behind the home-page title, links).
-- Maths: write `$...$` inline and `$$...$$` for displayed equations; MathJax renders them.
+- Pages: plain HTML files in `docs/`; the home page is `docs/index.html` and the lectures are `docs/2026-weekN.html`.
+- Images of the pages are in `docs/images/`; lecture notes, slides and papers are in `docs/assets/`.
+- `docs/chapterN.html` are the old lecture addresses. They forward to the new pages.
+- `docs/_layouts/default.html` and `docs/_config.yml` are used only by the Markdown pages in `docs/assets/`.
 
 ## Labs
 

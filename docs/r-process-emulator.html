@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Teaching a neural network to predict heavy-element abundances that normally need a full reaction network.">
+<link rel="canonical" href="https://dilru1.github.io/nuc-astro-2026/r-process-emulator.html">
+<title>A neural emulator for r-process nucleosynthesis | Dilruwan Dehiwalage Don</title>
+<style>
+/* Computers only: full width, with text that grows with the window so that lines do not get too long */
+@media (min-width: 1025px) { body { margin: 16px 24px; font-size: clamp(16px, 1.25vw, 22px); } }
+</style>
+</head>
+
+<body bgcolor="#FFFFFF" text="#000000" link="#0000FF" alink="#FF0000" vlink="#990099">
+
+<h1>A neural emulator for r-process nucleosynthesis</h1>
+
+<p><b>Student:</b> Nethmal Pasidu</p>
+
+<p>About half of the elements heavier than iron form by rapid neutron capture. Reaction-network codes predict how much of each element is made, but they are too slow to run for every condition we want to test. Can a neural network stand in for them, and tell us when not to trust it?</p>
+
+<p>The work has 4 steps:</p>
+
+<ol>
+<li><b>Sample.</b> Choose electron fractions, entropies and expansion times that cover the possible conditions.
+<li><b>Compute.</b> Run the WinNet reaction network for each one.
+<li><b>Emulate.</b> Train an ensemble of neural networks to predict the element abundances with uncertainties.
+<li><b>Infer.</b> Use the fast emulator to ask which conditions explain the elements seen in old stars.
+</ol>
+
+<p><b>Methods and tools:</b> Deep ensembles, WinNet, Bayesian inference, r-process</p>
+
+<p>The full description and the results are on the <a href="undergraduate-research.html#nuclear">undergraduate research</a> page.</p>
+
+<h2>Figures</h2>
+
+<p><a href="images/r-process-path.webp"><img src="images/r-process-path.webp" width="60%" border="0" alt="Chart of nuclei by neutron and proton number, with the r-process path far from the stable nuclei"></a><br>
+<i>Nuclei present one second after a simulated ejection of neutron-rich matter (blue to black, by abundance), and those left after radioactive decay (sand). Dashed lines mark closed shells. Calculated with the WinNet reaction network.</i></p>
+
+<p><a href="images/r-process-abundances.webp"><img src="images/r-process-abundances.webp" width="60%" border="0" alt="Abundance against mass number for different electron fractions, with three peaks"></a><br>
+<i>Average final abundances for matter with different electron fractions. Only neutron-rich matter (low electron fraction) reaches the third peak, where gold and platinum form.</i></p>
+
+<p><a href="images/emulator-vs-network.webp"><img src="images/emulator-vs-network.webp" width="60%" border="0" alt="Abundance against proton number for three cases, comparing the WinNet network with the neural emulator"></a><br>
+<i>Abundances from the WinNet network (line) and from the neural emulator (points) for three calculations not used in training. Lower panels: difference in dex; error bars show the spread of the five networks.</i></p>
+
+
+<hr>
+
+<p><a href="2026.html">Course 2026</a> |
+<a href="2027.html">Course 2027</a> |
+<a href="undergraduate-research.html">Undergraduate research</a> |
+<a href="https://github.com/Dilru1/nuc-astro-2026">Course repository on GitHub</a></p>
+
+<p><center>
+<a href="index.html">Dilruwan Dehiwalage Don's Home Page</a>
+</center></p>
+
+<p>Dilruwan Dehiwalage Don, Department of Nuclear Science, University of Colombo</p>
+
+</body>
+</html>
